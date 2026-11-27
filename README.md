@@ -44,5 +44,11 @@ Internship prototype for estimating indoor window and wall measurements from pho
 
 ---
 
+## 📊 GitLab Contributions
+
+![GitLab Contributions](./assets/gitlab-contributions.svg)
+
+--
+
 ## 📫 Get in touch
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomas-simoes/)
