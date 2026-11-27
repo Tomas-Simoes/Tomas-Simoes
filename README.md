@@ -42,8 +42,6 @@ Internship prototype for estimating indoor window and wall measurements from pho
 **Stack:** Python w/ Ultralytics and YOLO  
 **Published Research Paper:** [Sensors 2025](https://www.mdpi.com/1424-8220/25/21/6744)
 
----
-
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" width="25" alt="GitLab"> GitLab Contributions
 
 ![GitLab Contributions](./assets/gitlab-contributions.svg)
