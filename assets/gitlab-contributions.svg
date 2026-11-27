@@ -377,16 +377,16 @@
 <rect x="749" y="99" width="11" height="11" rx="2" fill="#8993a4" fill-opacity="0.20"><title>2026-11-20: 0 contributions</title></rect>
 <rect x="749" y="113" width="11" height="11" rx="2" fill="#8993a4" fill-opacity="0.20"><title>2026-11-21: 0 contributions</title></rect>
 <rect x="763" y="29" width="11" height="11" rx="2" fill="#8993a4" fill-opacity="0.20"><title>2026-11-22: 0 contributions</title></rect>
-<rect x="763" y="43" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-11-23: 1 contributions</title></rect>
-<rect x="763" y="57" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-11-24: 2 contributions</title></rect>
-<rect x="763" y="71" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-11-25: 1 contributions</title></rect>
-<rect x="763" y="85" width="11" height="11" rx="2" fill="#40c463"><title>2026-11-26: 6 contributions</title></rect>
-<rect x="763" y="99" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-11-27: 1 contributions</title></rect>
+<rect x="763" y="43" width="11" height="11" rx="2" fill="#fed7aa"><title>2026-11-23: 1 contributions</title></rect>
+<rect x="763" y="57" width="11" height="11" rx="2" fill="#fed7aa"><title>2026-11-24: 2 contributions</title></rect>
+<rect x="763" y="71" width="11" height="11" rx="2" fill="#fed7aa"><title>2026-11-25: 1 contributions</title></rect>
+<rect x="763" y="85" width="11" height="11" rx="2" fill="#fb923c"><title>2026-11-26: 6 contributions</title></rect>
+<rect x="763" y="99" width="11" height="11" rx="2" fill="#fed7aa"><title>2026-11-27: 1 contributions</title></rect>
 <text x="3" y="151">11 contributions in the last 365 days</text>
 <text x="665" y="151">Less</text>
 <rect x="690" y="141" width="10" height="10" rx="2" fill="#8993a4" fill-opacity="0.20"/>
-<rect x="703" y="141" width="10" height="10" rx="2" fill="#9be9a8"/>
-<rect x="716" y="141" width="10" height="10" rx="2" fill="#40c463"/>
-<rect x="729" y="141" width="10" height="10" rx="2" fill="#30a14e"/>
-<rect x="742" y="141" width="10" height="10" rx="2" fill="#216e39"/>
+<rect x="703" y="141" width="10" height="10" rx="2" fill="#fed7aa"/>
+<rect x="716" y="141" width="10" height="10" rx="2" fill="#fb923c"/>
+<rect x="729" y="141" width="10" height="10" rx="2" fill="#fc6d26"/>
+<rect x="742" y="141" width="10" height="10" rx="2" fill="#c2410c"/>
 <text x="757" y="151">More</text></g></svg>

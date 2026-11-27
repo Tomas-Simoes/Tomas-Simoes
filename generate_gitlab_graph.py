@@ -26,8 +26,7 @@ end = date.today()
 start = end - timedelta(days=364)
 first_sunday = start - timedelta(days=(start.weekday() + 1) % 7)
 weeks = (end - first_sunday).days // 7 + 1
-palette = ['#8993a433', '#9be9a8', '#40c463', '#30a14e', '#216e39']
-# Fixed count thresholds ensure colors are comparable across exports.
+palette = ['#8993a433', '#fed7aa', '#fb923c', '#fc6d26', '#c2410c']# Fixed count thresholds ensure colors are comparable across exports.
 step, left, top = 14, 35, 29
 width = left + weeks * step + 10
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 164" role="img" aria-labelledby="title">',

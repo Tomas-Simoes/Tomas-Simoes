@@ -44,7 +44,7 @@ Internship prototype for estimating indoor window and wall measurements from pho
 
 ---
 
-## 📊 GitLab Contributions
+## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" width="25" alt="GitLab"> GitLab Contributions
 
 ![GitLab Contributions](./assets/gitlab-contributions.svg)
 
